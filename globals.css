@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+:root {
+  --brand: #15803d;
+  --brand-dark: #14532d;
+  --sand: #f5f0e6;
+}
+
+@theme {
+  --color-brand: #15803d;
+  --color-brand-dark: #14532d;
+  --color-sand: #f5f0e6;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-image: radial-gradient(
+    circle at top left,
+    rgba(21, 128, 61, 0.06),
+    transparent 45%
+  );
+}
+
+/* شريط تمرير أنيق */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-thumb {
+  background: #16a34a55;
+  border-radius: 999px;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.animate-fade-up {
+  animation: fadeUp 0.5s ease both;
+}
